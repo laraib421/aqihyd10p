@@ -12,5 +12,5 @@ shap
 numpy
 flask
 phonenumbers
-altair==5.4.1
+altair==5.4.2
 plotly
