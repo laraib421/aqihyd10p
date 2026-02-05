@@ -2,7 +2,7 @@
 pymongo
 pandas
 scikit-learn
-streamlit
+streamlit==1.53.1
 requests
 joblib
 python-dotenv
@@ -12,4 +12,5 @@ shap
 numpy
 flask
 phonenumbers
-altair
+altair==5.4.1
+plotly
