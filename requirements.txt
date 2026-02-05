@@ -1,0 +1,14 @@
+
+pymongo
+pandas
+scikit-learn
+streamlit
+requests
+joblib
+python-dotenv
+matplotlib
+seaborn
+shap
+numpy
+flask
+phonenumbers
